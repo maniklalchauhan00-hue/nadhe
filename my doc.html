@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To My Cutie Pie</title>
+    <style>
+        body { 
+            margin: 0; 
+            height: 100vh; 
+            background: linear-gradient(45deg, #ff6b9d, #c44569); 
+            font-family: 'Arial', cursive; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            color: white; 
+            text-align: center; 
+            cursor: pointer;
+            transition: all 0.5s;
+        }
+        .page { 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            max-width: 600px; 
+            padding: 20px; 
+        }
+        h1 { font-size: 3em; margin: 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        p { font-size: 1.5em; line-height: 1.4; margin: 20px 0; }
+        .love { font-size: 2.5em; color: #ffd700; margin-top: 40px; font-weight: bold; }
+        .tap { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%); font-size: 1.2em; opacity: 0.8; }
+    </style>
+</head>
+<body>
+    <div id="page1" class="page">
+        <h1>To my cutie pie</h1>
+        <div class="tap">👆 Tap anywhere to continue</div>
+    </div>
+    
+    <div id="page2" class="page" style="display: none;">
+        <p>Thank you for being with me for soo many years.<br>Thank you for trusting me soo blindly.<br>Thank you for everything.<br><br>I just wanted to say that you are the best woman!!!!!!!</p>
+        <div class="love">I love you</div>
+    </div>
+
+    <script>
+        document.body.onclick = function() {
+            document.getElementById('page1').style.display = 'none';
+            document.getElementById('page2').style.display = 'flex';
+            // Timer removed - stays open forever now! 💕
+        }
+    </script>
+</body>
+</html>
